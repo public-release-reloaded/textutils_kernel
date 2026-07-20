@@ -12,10 +12,10 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "core"
-  "ppx_jane"
-  "dune"     {>= "3.17.0"}
-  "uutf"     {>= "1.0.2"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
+  "uutf" {>= "1.0.2"}
 ]
 available: arch != "x86_32"
 synopsis: "Text output utilities"
